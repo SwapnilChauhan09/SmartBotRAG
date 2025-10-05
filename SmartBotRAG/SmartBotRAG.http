@@ -1,0 +1,6 @@
+@SmartBotRAG_HostAddress = http://localhost:5259
+
+GET {{SmartBotRAG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
