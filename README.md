@@ -158,6 +158,9 @@ It demonstrates the **Retrieval-Augmented Generation (RAG)** pattern in a minima
     "question": "total leaves",
     "userRole": "admin"}'
    ```
+<img width="1455" height="642" alt="image" src="https://github.com/user-attachments/assets/be7c0e16-7119-4c25-9d65-fc4616eebf1d" />
+
+   
 4. Ask a question:
    ```curl
     curl -X 'POST' \
@@ -167,6 +170,12 @@ It demonstrates the **Retrieval-Augmented Generation (RAG)** pattern in a minima
     -H 'Content-Type: multipart/form-data' \
     -F 'File=@sample.pdf;type=application/pdf'
    ```
+  <img width="731" height="267" alt="image" src="https://github.com/user-attachments/assets/06437a43-0562-42b4-9a76-78421c0b6e97" />
+
+   
+  <img width="1415" height="602" alt="image" src="https://github.com/user-attachments/assets/99ae4092-fbd8-478c-87bc-4f1c25cdaafe" />
+
+   
 5. Observe response. If `OPENAI_API_KEY` set, AI summary returned; otherwise simple fallback.
 
 ### Please Note : default Id and Passwords -> admin : admin123, user : user123, hr : hr123 #
